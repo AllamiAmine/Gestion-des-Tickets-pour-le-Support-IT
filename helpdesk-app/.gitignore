@@ -1,0 +1,27 @@
+﻿# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.build/
+.cache/
+.turbo/
+.vercel/
+coverage/
+*.log
+
+# Env
+.env
+.env.*.local
+
+# Java / Spring
+target/
+build/
+*.jar
+*.war
+*.ear
+
+# IDE
+.vscode/
+.idea/
+*.iml

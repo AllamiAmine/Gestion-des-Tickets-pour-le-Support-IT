@@ -1,0 +1,427 @@
+/* AuditTab Component Styles */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.summaryText {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #64748b);
+  font-weight: 500;
+}
+
+.auditList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auditItem {
+  background: var(--bg-secondary, #f8fafc);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  transition: all 0.2s ease;
+}
+
+.auditItem:hover {
+  background: var(--bg-hover, #f1f5f9);
+  border-color: var(--border-hover, #cbd5e1);
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.auditHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.actionInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.actionIcon {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.actionDetails {
+  flex: 1;
+  min-width: 0;
+}
+
+.actionTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin-bottom: 0.125rem;
+}
+
+.actionTime {
+  font-size: 0.75rem;
+  color: var(--text-secondary, #64748b);
+  line-height: 1;
+}
+
+.actorInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.actorAvatar {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.actorDetails {
+  text-align: right;
+}
+
+.actorName {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  line-height: 1.2;
+  margin-bottom: 0.125rem;
+}
+
+.actorRole {
+  font-size: 0.6875rem;
+  color: var(--text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.changeDetails {
+  background: var(--bg-tertiary, #f1f5f9);
+  border: 1px solid var(--border-light, #f1f5f9);
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.fieldName {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.fieldLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.fieldValue {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+}
+
+.changeItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.changeItem:last-child {
+  margin-bottom: 0;
+}
+
+.changeLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  min-width: 6rem;
+  flex-shrink: 0;
+}
+
+.changeValue {
+  font-size: 0.875rem;
+  color: var(--text-primary, #374151);
+  word-break: break-word;
+  flex: 1;
+}
+
+.technicalDetails {
+  background: var(--bg-quaternary, #f8fafc);
+  border: 1px solid var(--border-light, #f1f5f9);
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+}
+
+.technicalTitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.technicalItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.technicalItem:last-child {
+  margin-bottom: 0;
+}
+
+.technicalLabel {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary, #64748b);
+  min-width: 5rem;
+  flex-shrink: 0;
+}
+
+.technicalValue {
+  font-size: 0.75rem;
+  color: var(--text-primary, #374151);
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  word-break: break-all;
+  flex: 1;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.emptyTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0 0 0.5rem 0;
+}
+
+.emptyMessage {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #64748b);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 24rem;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .auditHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .actionInfo {
+    width: 100%;
+  }
+
+  .actorInfo {
+    align-self: flex-end;
+  }
+
+  .actorDetails {
+    text-align: left;
+  }
+
+  .changeItem,
+  .technicalItem {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .changeLabel,
+  .technicalLabel {
+    min-width: auto;
+  }
+
+  .emptyState {
+    padding: 3rem 1rem;
+  }
+
+  .emptyIcon {
+    font-size: 2rem;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .header {
+    --border-color: #475569;
+  }
+
+  .title {
+    --text-primary: #f9fafb;
+  }
+
+  .summaryText {
+    --text-secondary: #94a3b8;
+  }
+
+  .auditItem {
+    --bg-secondary: #334155;
+    --border-color: #475569;
+    --bg-hover: #475569;
+    --border-hover: #64748b;
+  }
+
+  .actionTitle {
+    --text-primary: #f9fafb;
+  }
+
+  .actionTime {
+    --text-secondary: #94a3b8;
+  }
+
+  .actorName {
+    --text-primary: #f9fafb;
+  }
+
+  .actorRole {
+    --text-secondary: #94a3b8;
+  }
+
+  .changeDetails {
+    --bg-tertiary: #475569;
+    --border-light: #64748b;
+  }
+
+  .fieldValue {
+    --text-primary: #f9fafb;
+  }
+
+  .fieldLabel,
+  .changeLabel {
+    --text-secondary: #94a3b8;
+  }
+
+  .changeValue {
+    --text-primary: #e2e8f0;
+  }
+
+  .technicalDetails {
+    --bg-quaternary: #475569;
+    --border-light: #64748b;
+  }
+
+  .technicalTitle {
+    --text-secondary: #94a3b8;
+  }
+
+  .technicalLabel {
+    --text-secondary: #94a3b8;
+  }
+
+  .technicalValue {
+    --text-primary: #e2e8f0;
+  }
+
+  .emptyTitle {
+    --text-primary: #f9fafb;
+  }
+
+  .emptyMessage {
+    --text-secondary: #94a3b8;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .header {
+    border-bottom-width: 2px;
+  }
+
+  .auditItem {
+    border-width: 2px;
+  }
+
+  .changeDetails,
+  .technicalDetails {
+    border-width: 2px;
+  }
+
+  .fieldName {
+    border-bottom-width: 2px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .auditItem {
+    transition: none;
+  }
+}

@@ -1,0 +1,484 @@
+/* FiltersBar Component Styles */
+
+.filtersBar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  font-family: 'Inter', system-ui, sans-serif;
+  position: sticky;
+  top: 1rem;
+  z-index: 10;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+.searchContainer {
+  flex: 1;
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 2.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.8);
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.searchInput::placeholder {
+  color: #9ca3af;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background: white;
+}
+
+.toggleButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.8);
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.toggleButton:hover {
+  background: white;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filterIcon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+
+.filterCount {
+  background: #3b82f6;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.125rem 0.375rem;
+  border-radius: 9999px;
+  min-width: 1.25rem;
+  text-align: center;
+}
+
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.chevron.rotated {
+  transform: rotate(180deg);
+}
+
+.filtersContent {
+  border-top: 1px solid rgba(226, 232, 240, 0.8);
+  padding: 1.5rem;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filtersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filterLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.checkboxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  transition: color 0.2s ease;
+}
+
+.checkboxLabel:hover {
+  color: #3b82f6;
+}
+
+.checkbox {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 0.25rem;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+  position: relative;
+}
+
+.checkbox:checked {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.checkbox:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0.375rem;
+  height: 0.25rem;
+  border: 2px solid white;
+  border-top: none;
+  border-right: none;
+  transform: translate(-50%, -60%) rotate(-45deg);
+}
+
+.checkbox:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.checkboxText {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  user-select: none;
+}
+
+.select,
+.dateInput {
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  background: white;
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.select:hover,
+.dateInput:hover {
+  border-color: #cbd5e1;
+}
+
+.select:focus,
+.dateInput:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.filterActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+.actionButton {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 6rem;
+}
+
+.clearButton {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #6b7280;
+}
+
+.clearButton:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #374151;
+}
+
+.applyButton {
+  background: #3b82f6;
+  border: 1px solid #3b82f6;
+  color: white;
+}
+
+.applyButton:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .filtersGrid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .filtersBar {
+    position: static;
+    margin-bottom: 1rem;
+  }
+  
+  .searchRow {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  
+  .searchContainer {
+    width: 100%;
+  }
+  
+  .toggleButton {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .filtersContent {
+    padding: 1rem;
+  }
+  
+  .filtersGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .filterActions {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .actionButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .searchRow {
+    padding: 0.75rem;
+  }
+  
+  .searchInput {
+    padding: 0.625rem 0.75rem 0.625rem 2.5rem;
+    font-size: 0.8125rem;
+  }
+  
+  .searchIcon {
+    width: 1rem;
+    height: 1rem;
+    left: 0.625rem;
+  }
+  
+  .toggleButton {
+    padding: 0.625rem 0.75rem;
+    font-size: 0.8125rem;
+  }
+  
+  .filtersContent {
+    padding: 0.75rem;
+  }
+  
+  .filterLabel {
+    font-size: 0.8125rem;
+  }
+  
+  .checkboxText {
+    font-size: 0.8125rem;
+  }
+  
+  .select,
+  .dateInput {
+    padding: 0.625rem;
+    font-size: 0.8125rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .filtersBar {
+    background: rgba(30, 41, 59, 0.95);
+    border-color: rgba(71, 85, 105, 0.8);
+  }
+  
+  .searchInput,
+  .toggleButton,
+  .select,
+  .dateInput {
+    background: rgba(51, 65, 85, 0.8);
+    border-color: rgba(71, 85, 105, 0.8);
+    color: #f8fafc;
+  }
+  
+  .searchInput::placeholder {
+    color: #94a3b8;
+  }
+  
+  .searchIcon {
+    color: #94a3b8;
+  }
+  
+  .toggleButton:hover,
+  .select:hover,
+  .dateInput:hover {
+    background: rgba(71, 85, 105, 0.8);
+    border-color: rgba(100, 116, 139, 0.8);
+  }
+  
+  .searchInput:focus,
+  .select:focus,
+  .dateInput:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+    background: rgba(71, 85, 105, 0.8);
+  }
+  
+  .filterLabel,
+  .checkboxText {
+    color: #f8fafc;
+  }
+  
+  .checkboxLabel:hover {
+    color: #60a5fa;
+  }
+  
+  .checkbox {
+    border-color: #64748b;
+    background: rgba(51, 65, 85, 0.8);
+  }
+  
+  .checkbox:checked {
+    background: #3b82f6;
+    border-color: #3b82f6;
+  }
+  
+  .clearButton {
+    background: rgba(51, 65, 85, 0.8);
+    border-color: rgba(71, 85, 105, 0.8);
+    color: #cbd5e1;
+  }
+  
+  .clearButton:hover {
+    background: rgba(71, 85, 105, 0.8);
+    border-color: rgba(100, 116, 139, 0.8);
+    color: #f8fafc;
+  }
+  
+  .filtersContent {
+    border-top-color: rgba(71, 85, 105, 0.8);
+  }
+  
+  .filterActions {
+    border-top-color: rgba(71, 85, 105, 0.5);
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .searchInput,
+  .toggleButton,
+  .select,
+  .dateInput,
+  .actionButton {
+    border-width: 2px;
+  }
+  
+  .checkbox {
+    border-width: 3px;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .filtersBar,
+  .searchInput,
+  .toggleButton,
+  .select,
+  .dateInput,
+  .actionButton,
+  .checkbox,
+  .chevron {
+    transition: none;
+  }
+  
+  .filtersContent {
+    animation: none;
+  }
+  
+  .toggleButton:hover,
+  .applyButton:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,302 @@
+/* ConfirmDialog Component Styles */
+
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.dialog {
+  background: var(--bg-primary, #ffffff);
+  border-radius: 0.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  max-width: 28rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow: hidden;
+  animation: dialogEnter 0.2s ease-out;
+}
+
+@keyframes dialogEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary, #111827);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.body {
+  padding: 1rem 1.5rem;
+}
+
+.message {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #6b7280);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.footer {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  justify-content: flex-end;
+}
+
+.cancelButton {
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--border-color, #d1d5db);
+  border-radius: 0.375rem;
+  background: var(--bg-primary, #ffffff);
+  color: var(--text-primary, #374151);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancelButton:hover:not(:disabled) {
+  background: var(--bg-hover, #f9fafb);
+  border-color: var(--border-hover, #9ca3af);
+}
+
+.cancelButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.cancelButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.confirmButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.confirmButton.info {
+  background: var(--primary-color, #3b82f6);
+}
+
+.confirmButton.info:hover:not(:disabled) {
+  background: var(--primary-hover, #2563eb);
+}
+
+.confirmButton.warning {
+  background: var(--warning-color, #f59e0b);
+}
+
+.confirmButton.warning:hover:not(:disabled) {
+  background: var(--warning-hover, #d97706);
+}
+
+.confirmButton.danger {
+  background: var(--danger-color, #ef4444);
+}
+
+.confirmButton.danger:hover:not(:disabled) {
+  background: var(--danger-hover, #dc2626);
+}
+
+.confirmButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.confirmButton.warning:focus {
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+}
+
+.confirmButton.danger:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.confirmButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Variant-specific styling */
+.dialog.danger .header {
+  border-bottom: 1px solid rgba(239, 68, 68, 0.1);
+}
+
+.dialog.warning .header {
+  border-bottom: 1px solid rgba(245, 158, 11, 0.1);
+}
+
+.dialog.info .header {
+  border-bottom: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+/* Mobile responsive */
+@media (max-width: 640px) {
+  .backdrop {
+    padding: 0.5rem;
+  }
+
+  .dialog {
+    max-width: none;
+    width: 100%;
+  }
+
+  .header {
+    padding: 1rem 1rem 0 1rem;
+  }
+
+  .body {
+    padding: 0.75rem 1rem;
+  }
+
+  .footer {
+    padding: 0 1rem 1rem 1rem;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+
+  .cancelButton,
+  .confirmButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .backdrop {
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .dialog {
+    --bg-primary: #1f2937;
+    --text-primary: #f9fafb;
+    --text-secondary: #d1d5db;
+    --border-color: #374151;
+    --bg-hover: #374151;
+    --border-hover: #4b5563;
+  }
+
+  .cancelButton {
+    --bg-primary: #374151;
+    --text-primary: #f9fafb;
+    --border-color: #4b5563;
+    --bg-hover: #4b5563;
+    --border-hover: #6b7280;
+  }
+
+  .confirmButton.info {
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+  }
+
+  .confirmButton.warning {
+    --warning-color: #f59e0b;
+    --warning-hover: #d97706;
+  }
+
+  .confirmButton.danger {
+    --danger-color: #ef4444;
+    --danger-hover: #dc2626;
+  }
+
+  .dialog.danger .header {
+    border-bottom-color: rgba(239, 68, 68, 0.2);
+  }
+
+  .dialog.warning .header {
+    border-bottom-color: rgba(245, 158, 11, 0.2);
+  }
+
+  .dialog.info .header {
+    border-bottom-color: rgba(59, 130, 246, 0.2);
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .dialog {
+    border: 2px solid var(--border-color, #d1d5db);
+  }
+
+  .cancelButton,
+  .confirmButton {
+    border-width: 2px;
+  }
+
+  .confirmButton {
+    border: 2px solid transparent;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .dialog {
+    animation: none;
+  }
+
+  .cancelButton,
+  .confirmButton {
+    transition: none;
+  }
+
+  .spinner {
+    animation: none;
+  }
+}

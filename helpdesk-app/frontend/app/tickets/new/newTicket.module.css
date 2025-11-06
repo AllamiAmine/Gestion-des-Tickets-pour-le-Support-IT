@@ -1,0 +1,239 @@
+.pageContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.pageHeader {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.pageTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.pageDescription {
+  color: #6b7280;
+  font-size: 1rem;
+  max-width: 85%;
+}
+
+.formCard {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.formHeader {
+  background-color: #f9fafb;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 1.25rem 1.5rem;
+}
+
+.formHeaderTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.formContent {
+  padding: 1.5rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.fieldRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .fieldRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.fullWidthField {
+  grid-column: 1 / -1;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.textArea {
+  min-height: 180px;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  padding: 0.625rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 120px;
+}
+
+.primaryButton {
+  background-color: #1976d2;
+  color: white;
+}
+
+.primaryButton:hover {
+  background-color: #1565c0;
+}
+
+.secondaryButton {
+  background-color: transparent;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+}
+
+.secondaryButton:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.tipCard {
+  background-color: #f0f7ff;
+  border-radius: 12px;
+  border: 1px solid #e0ebff;
+  padding: 1.25rem;
+}
+
+.tipTitle {
+  font-weight: 600;
+  color: #1976d2;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tipList {
+  padding-left: 1.25rem;
+  color: #4b5563;
+}
+
+.tipList li {
+  margin-bottom: 0.5rem;
+}
+
+.fileDropzone {
+  border: 2px dashed #cbd5e1;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #f8fafc;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.fileDropzone:hover {
+  border-color: #94a3b8;
+  background-color: #f1f5f9;
+}
+
+.fileList {
+  margin-top: 1rem;
+}
+
+.fileItem {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background-color: #f1f5f9;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  justify-content: space-between;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fileName {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.fileSize {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.removeFile {
+  color: #ef4444;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.removeFile:hover {
+  color: #dc2626;
+}
+
+.successContainer {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.successIcon {
+  font-size: 4rem;
+  color: #10b981;
+  margin-bottom: 1rem;
+}
+
+.successTitle {
+  font-size: 1.5rem;
+  color: #10b981;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.successMessage {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.loadingSpinner {
+  margin-top: 1.5rem;
+}
+
+.errorAlert {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #ef4444;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
